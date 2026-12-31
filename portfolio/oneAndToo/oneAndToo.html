@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/mobileStyle.css" />
+    <link rel="stylesheet" href="/portfolio/project.css" />
+    <title>Project Title — Sam De Armas</title>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav>
+      <a href="/index.html" class="nav-logo">Sam De Armas</a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input" />
+      <label for="nav-toggle" class="nav-toggle-label">
+        <span></span><span></span><span></span>
+      </label>
+      <div class="nav-links">
+        <a href="/index.html#portfolio">portfolio</a>
+        <a href="/index.html#contact">contact</a>
+      </div>
+    </nav>
+
+    <!-- Project Content Container -->
+    <main class="project-container">
+      <!-- PASTE YOUR BLOCKS BELOW IN ANY ORDER -->
+
+      <h1 class="project-title">"One and Too..."</h1>
+      <style>
+        .yt-link {
+          position: relative;
+          display: inline-block;
+          overflow: hidden;
+          text-decoration: none;
+        }
+
+        .yt-link .single-img {
+          display: block;
+          transition:
+            transform 0.2s ease,
+            filter 0.2s ease;
+        }
+
+        .yt-link::after {
+          content: "Experience on YouTube";
+          position: absolute;
+          inset: 0;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          background: rgba(0, 0, 0, 0.6);
+          color: #fff;
+          font-weight: 600;
+          opacity: 0;
+          transition: opacity 0.2s ease;
+          pointer-events: none;
+        }
+
+        .yt-link:hover::after,
+        .yt-link:focus-visible::after {
+          opacity: 1;
+        }
+
+        .yt-link:hover .single-img,
+        .yt-link:focus-visible .single-img {
+          transform: scale(1.03);
+        }
+      </style>
+
+      <a
+        class="yt-link"
+        href="https://www.youtube.com/watch?v=yg9hMi4nzBw"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <img
+          class="single-img"
+          src="/portfolio/oneAndToo/imgs/one_03.png"
+          alt="360 Video version of the virtual reality experience for One and too..."
+        />
+      </a>
+      <p class="caption">
+        360 Video version of the virtual reality experience for "One and
+        too...".
+      </p>
+      <div class="grid-2">
+        <div>
+          <img src="/portfolio/oneAndToo/imgs/one_01.webp" alt="Left Image" />
+          <p class="caption">Seated position of installation.</p>
+        </div>
+        <div>
+          <img src="/portfolio/oneAndToo/imgs/one_02.webp" alt="Right Image" />
+          <p class="caption">Full installation.</p>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
