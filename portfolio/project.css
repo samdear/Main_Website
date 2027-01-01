@@ -108,3 +108,10 @@ body {
   color: white;
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 1rem;
+  font-size: 40px;
+  color: rgb(0, 0, 0);
+}

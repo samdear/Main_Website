@@ -26,6 +26,7 @@ The HTML Page Base Start every new project page with this shell: HTML
     <!-- Project Content Container -->
     <main class="project-container">
       <!-- PASTE YOUR BLOCKS BELOW IN ANY ORDER -->
+      <a href="/portfolio/all.html" class="back-link">←</a>
     </main>
   </body>
 </html>
