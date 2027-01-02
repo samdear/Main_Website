@@ -61,3 +61,38 @@ body {
   transform: scale(1.05);
   /* animation: wiggle 0.4s ease-in-out infinite; */
 }
+
+/* ------------ */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin: 1rem 1rem 2rem;
+}
+.filters button {
+  font: inherit;
+  font-size: 1rem;
+  color: inherit;
+  background: rgba(0, 0, 0, 0.222);
+  border: 1px solid;
+  padding: 0.3rem 0.9rem;
+  cursor: pointer;
+}
+.filters button[aria-pressed="true"] {
+  text-decoration: underline;
+  border-width: 2px;
+}
+
+.filters button:hover {
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.project-type {
+  display: block;
+  font-size: 0.8rem;
+  opacity: 0.7;
+}
+.project-card[hidden] {
+  display: none !important;
+}

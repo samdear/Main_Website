@@ -26,33 +26,94 @@
     </nav>
     <h1 class="portfolio-h1">ALL</h1>
 
+    <div class="filters">
+      <button type="button" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" data-filter="physical" aria-pressed="false">
+        Physical computing
+      </button>
+      <button type="button" data-filter="web" aria-pressed="false">Web</button>
+      <button type="button" data-filter="video" aria-pressed="false">
+        Video
+      </button>
+      <button type="button" data-filter="vr" aria-pressed="false">VR</button>
+    </div>
+
     <div class="projects-grid">
-      <a href="/portfolio/lamp/lamp.html" class="project-card">
+      <a
+        href="/portfolio/lamp/lamp.html"
+        class="project-card"
+        data-type="physical"
+      >
         <img src="/portfolio/lamp/imgs/justALamp.png" alt="Just a Lamp?" />
         <span class="project-title">Just a Lamp?</span>
       </a>
-      <a href="/portfolio/headbreak/headbreak.html" class="project-card">
+      <a
+        href="/portfolio/silentdisco/silentdisco.html"
+        class="project-card"
+        data-type="web"
+      >
+        <img
+          src="/portfolio/silentdisco/imgs/sd_01.png"
+          alt="Silent Study Disco"
+        />
+        <span class="project-title">Silent "Study" Disco</span>
+      </a>
+      <a
+        href="/portfolio/headbreak/headbreak.html"
+        class="project-card"
+        data-type="vr"
+      >
         <img src="/portfolio/headbreak/imgs/hb_01.png" alt="Head Break" />
         <span class="project-title">Head Break</span>
       </a>
-      <a href="https://samdear.github.io/BLUR/" class="project-card">
+      <a
+        href="https://samdear.github.io/BLUR/"
+        class="project-card"
+        data-type="web video"
+      >
         <img src="/media/imgs/blur.png" alt="BLUR" />
         <span class="project-title">BLUR</span>
       </a>
-
-      <a href="/portfolio/phone/phone.html" class="project-card">
+      <a
+        href="/portfolio/phone/phone.html"
+        class="project-card"
+        data-type="physical"
+      >
         <img src="/portfolio/phone/imgs/phone.png" alt="Phone" />
         <span class="project-title">Sam’s Phone || Josh’s Phone</span>
       </a>
-
-      <a href="/portfolio/pusher/pusher.html" class="project-card">
+      <a
+        href="/portfolio/pusher/pusher.html"
+        class="project-card"
+        data-type="physical"
+      >
         <img src="/portfolio/pusher/imgs/pusher_06.png" alt="Clothes Pusher" />
         <span class="project-title">Remote-Controlled Chindōgu</span>
       </a>
-      <a href="/portfolio/oneandtoo/oneandtoo.html" class="project-card">
+      <a
+        href="/portfolio/oneandtoo/oneandtoo.html"
+        class="project-card"
+        data-type="vr"
+      >
         <img src="/portfolio/oneandtoo/imgs/one_03.png" alt="One and Too..." />
         <span class="project-title">One and Too...</span>
       </a>
     </div>
+
+    <script>
+      const buttons = document.querySelectorAll(".filters button");
+      const cards = document.querySelectorAll(".project-card");
+
+      buttons.forEach((button) => {
+        button.addEventListener("click", () => {
+          const filter = button.dataset.filter;
+          buttons.forEach((b) => b.setAttribute("aria-pressed", b === button));
+          cards.forEach((card) => {
+            const types = card.dataset.type.split(" ");
+            card.hidden = filter !== "all" && !types.includes(filter);
+          });
+        });
+      });
+    </script>
   </body>
 </html>

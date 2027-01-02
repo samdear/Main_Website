@@ -115,3 +115,52 @@ body {
   font-size: 40px;
   color: rgb(0, 0, 0);
 }
+
+/* Carousel */
+.carousel {
+  margin: 2rem 0 0.5rem;
+}
+.carousel-track {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+.carousel-track::-webkit-scrollbar {
+  display: none;
+}
+.carousel-slide {
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+  margin: 0;
+}
+.carousel-slide img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: contain; /* use "cover" to fill the frame and crop */
+}
+.carousel-controls {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+.carousel-controls button {
+  background: rgba(255, 255, 255, 0.244);
+  border: 2px solid rgb(0, 0, 0);
+  color: black;
+  font: inherit;
+  font-size: 2rem;
+  padding: 0.2rem 0.5rem;
+  cursor: pointer;
+}
+
+.carousel-controls {
+  align-items: center;
+}
+
+.carousel-controls a.paragraph-text {
+  margin: 0;
+  padding: 0.25rem 0.5rem;
+  color: #000;
+}

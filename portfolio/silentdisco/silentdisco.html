@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/mobileStyle.css" />
+    <link rel="stylesheet" href="/portfolio/project.css" />
+    <script src="/portfolio/project.js" defer></script>
+    <title>Silent Study Disco — Sam De Armas</title>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav>
+      <a href="/index.html" class="nav-logo">Sam De Armas</a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input" />
+      <label for="nav-toggle" class="nav-toggle-label">
+        <span></span><span></span><span></span>
+      </label>
+      <div class="nav-links">
+        <a href="/portfolio/all.html">portfolio</a>
+        <a href="/index.html#contact">contact</a>
+      </div>
+    </nav>
+
+    <!-- Project Content Container -->
+    <main class="project-container">
+      <!-- PASTE YOUR BLOCKS BELOW IN ANY ORDER -->
+      <h1 class="project-title">"Silent Study Disco"</h1>
+      <p class="paragraph-text">
+        A cozy website for studying with friends online, without having to talk
+        to them.
+      </p>
+
+      <div class="carousel">
+        <div class="carousel-track" tabindex="0">
+          <figure class="carousel-slide">
+            <img
+              src="/portfolio/silentdisco/imgs/sd_01.png"
+              alt="Description"
+            />
+          </figure>
+          <figure class="carousel-slide">
+            <img
+              src="/portfolio/silentdisco/imgs/sd_02.png"
+              alt="Description"
+            />
+          </figure>
+          <figure class="carousel-slide">
+            <img
+              src="/portfolio/silentdisco/imgs/sd_03.png"
+              alt="Description"
+            />
+          </figure>
+          <figure class="carousel-slide">
+            <img
+              src="/portfolio/silentdisco/imgs/sd_04.png"
+              alt="Description"
+            />
+          </figure>
+          <figure class="carousel-slide">
+            <img
+              src="/portfolio/silentdisco/imgs/sd_05.png"
+              alt="Description"
+            />
+          </figure>
+          <figure class="carousel-slide">
+            <img
+              src="/portfolio/silentdisco/imgs/sd_06.png"
+              alt="Description"
+            />
+          </figure>
+        </div>
+        <div class="carousel-controls">
+          <button type="button" data-dir="-1" aria-label="Previous image">
+            ←
+          </button>
+          <a class="paragraph-text" href="https://silent-study-disco.ai.studio/"
+            >Try it out! (Room code: sam)</a
+          >
+          <button type="button" data-dir="1" aria-label="Next image">→</button>
+        </div>
+      </div>
+
+      <h2 class="section-title">The Idea</h2>
+      <p class="paragraph-text">
+        Sometimes you want company while you work, just not a FaceTime call or a
+        group chat that turns into a two-hour distraction. So I made Silent
+        “Study” Disco: you join a room, doodle yourself, pick an emoji, and
+        share what you're listening to.
+      </p>
+
+      <h2 class="section-title">Original Version</h2>
+      <img
+        class="single-img"
+        src="/portfolio/silentdisco/imgs/sd_09.webp"
+        alt="Description"
+      />
+
+      <img
+        class="single-img"
+        src="/portfolio/silentdisco/imgs/sd_10.webp"
+        alt="Description"
+      />
+
+      <p class="paragraph-text">
+        I originally came up with this idea before ChatGPT and built a prototype
+        with React, Express, and Socket.io just to see if it would hold up.
+        Getting real-time communication working smoothly was a great WebSockets
+        and API puzzle. As AI got more accessible, I saw a way to push the
+        experience further, using it for music selection and a more personalized
+        UX/UI. Instead of starting from scratch, I used that prototype as a base
+        and worked with AI to remake it around the Gemini API so it could adapt
+        as well.
+      </p>
+
+      <p class="paragraph-text">
+        <strong>Built with:</strong> React, TypeScript, Express, Socket.io,
+        Gemini API, iTunes &amp; Last.fm
+      </p>
+
+      <a href="/portfolio/all.html" class="back-link">←</a>
+    </main>
+  </body>
+</html>
